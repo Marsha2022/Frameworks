@@ -1,0 +1,74 @@
+{
+  "lab": "lab1_knn",
+  "results": {
+    "baseline|clf": {
+      "f1": 0.171875,
+      "recall": 0.12941176470588237,
+      "precision": 0.2558139534883721,
+      "roc_auc": 0.4969521487351417,
+      "accuracy": 0.6187050359712231
+    },
+    "baseline|reg": {
+      "rmse": 25.71203801859266,
+      "mae": 19.96324739691795,
+      "r2": 0.061548595913801796
+    },
+    "improved|clf": {
+      "f1": 0.3393939393939394,
+      "recall": 0.32941176470588235,
+      "precision": 0.35,
+      "roc_auc": 0.5299908564462054,
+      "accuracy": 0.6079136690647482
+    },
+    "improved|reg": {
+      "rmse": 24.1464591222061,
+      "mae": 20.33474291061415,
+      "r2": 0.1723519552225672
+    },
+    "own_baseline|clf": {
+      "f1": 0.171875,
+      "recall": 0.12941176470588237,
+      "precision": 0.2558139534883721,
+      "roc_auc": 0.4969521487351417,
+      "accuracy": 0.6187050359712231
+    },
+    "own_baseline|reg": {
+      "rmse": 25.71203801859266,
+      "mae": 19.96324739691795,
+      "r2": 0.061548595913801796
+    },
+    "own_improved|clf": {
+      "f1": 0.3393939393939394,
+      "recall": 0.32941176470588235,
+      "precision": 0.35,
+      "roc_auc": 0.5299908564462054,
+      "accuracy": 0.6079136690647482
+    },
+    "own_improved|reg": {
+      "rmse": 24.1464591222061,
+      "mae": 20.33474291061415,
+      "r2": 0.1723519552225672
+    }
+  },
+  "configs": {
+    "clf_improved": {
+      "impute": false,
+      "scaler": "standard",
+      "kbest": 4,
+      "k": 1,
+      "weights": "uniform",
+      "p": 2
+    },
+    "reg_improved": {
+      "variant": "base",
+      "impute": true,
+      "scaler": "minmax",
+      "cap": 69.03,
+      "ytrans": null,
+      "pca": 0.95,
+      "k": 30,
+      "weights": "distance",
+      "p": 1
+    }
+  }
+}

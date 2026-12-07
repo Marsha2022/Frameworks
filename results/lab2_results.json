@@ -1,0 +1,72 @@
+{
+  "lab": "lab2_linear_logistic",
+  "results": {
+    "baseline|clf": {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "roc_auc": 0.510880829015544,
+      "accuracy": 0.6906474820143885
+    },
+    "baseline|reg": {
+      "rmse": 27.200997350339637,
+      "mae": 23.292150161503262,
+      "r2": -0.05028809201694395
+    },
+    "improved|clf": {
+      "f1": 0.32727272727272727,
+      "recall": 0.4235294117647059,
+      "precision": 0.26666666666666666,
+      "roc_auc": 0.44529106979579397,
+      "accuracy": 0.4676258992805755
+    },
+    "improved|reg": {
+      "rmse": 26.66792839732081,
+      "mae": 22.840682921074485,
+      "r2": -0.00952562228656495
+    },
+    "own_baseline|clf": {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "roc_auc": 0.510880829015544,
+      "accuracy": 0.6906474820143885
+    },
+    "own_baseline|reg": {
+      "rmse": 27.200997350339637,
+      "mae": 23.292150161503262,
+      "r2": -0.05028809201694395
+    },
+    "own_improved|clf": {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "roc_auc": 0.44541298384638833,
+      "accuracy": 0.6942446043165468
+    },
+    "own_improved|reg": {
+      "rmse": 26.66792839732081,
+      "mae": 22.840682921074485,
+      "r2": -0.00952562228656495
+    }
+  },
+  "configs": {
+    "clf_improved": {
+      "impute": false,
+      "scaler": "none",
+      "C": 0.001,
+      "ovr": false,
+      "poly": 2,
+      "pca": 0.95
+    },
+    "reg_improved": {
+      "variant": "ma20",
+      "impute": true,
+      "scaler": "minmax",
+      "alpha": 0.0,
+      "clip": 0.05,
+      "cap": 69.03,
+      "ytrans": null
+    }
+  }
+}
